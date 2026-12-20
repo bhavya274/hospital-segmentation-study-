@@ -1,0 +1,30 @@
+table,issue,rows_affected,action
+opd_visits,duplicate primary key,1544,"dropped repeats, kept first"
+admissions,duplicate primary key,90,"dropped repeats, kept first"
+lab_tests,duplicate primary key,502,"dropped repeats, kept first"
+billing,duplicate primary key,1266,"dropped repeats, kept first"
+opd_visits,visit_date in dd-mm-yyyy instead of ISO,19441,parsed both formats
+admissions,admit_date in dd-mm-yyyy instead of ISO,1803,parsed both formats
+admissions,discharge_date in dd-mm-yyyy instead of ISO,1876,parsed both formats
+lab_tests,test_date in dd-mm-yyyy instead of ISO,8368,parsed both formats
+billing,bill_date in dd-mm-yyyy instead of ISO,20797,parsed both formats
+opd_visits,hospital name spelled 4+ ways,16,mapped to H1-H4
+admissions,hospital name spelled 4+ ways,16,mapped to H1-H4
+lab_tests,hospital name spelled 4+ ways,16,mapped to H1-H4
+billing,hospital name spelled 4+ ways,16,mapped to H1-H4
+opd_visits,gender coded Male/M/male/m ...,76998,standardised to M/F
+admissions,gender coded Male/M/male/m ...,7304,standardised to M/F
+opd_visits,age typed as a date of birth,34593,converted: (encounter date - DOB)/365.25
+opd_visits,age missing/impossible after conversion,162,"set to NaN, later filled with patient median"
+admissions,age typed as a date of birth,3295,converted: (encounter date - DOB)/365.25
+admissions,age missing/impossible after conversion,26,"set to NaN, later filled with patient median"
+opd_visits,diagnosis as free text (no code),192952,"mapped to 12 groups: rules 178,416, fuzzy 11,557, unclassified 2,979"
+admissions,diagnosis as free text (no code),18064,"mapped to 12 groups: rules 16,735, fuzzy 1,071, unclassified 258"
+opd_visits,doctor_id missing,3769,kept; excluded from doctor-level analysis only
+admissions,doctor_id missing,289,kept; excluded from doctor-level analysis only
+billing,GST counted twice (total = net + 2xGST),13943,"total_clean = net + GST; Rs 12,670,130 overstatement removed"
+billing,total does not reconcile for any other reason,0,none found
+billing,"extreme bills above 99.5th pct (Rs 284,205)",1056,kept; winsorised when building features
+billing,refund / negative bills,589,kept (net revenue)
+lab_tests,test name spelled many ways,46,standardised to 14 tests; unmapped 0
+admissions,discharge before admit / zero-day stay,0,LOS floored at 1 day

@@ -1,0 +1,3 @@
+,segments,smallest_segment_pct,silhouette,davies_bouldin,kpis_clearly_different,resample_stability_ARI,uses_growth_seasonality_admissions
+RFM scoring,6,6.6,0.069,2.46,5 of 7,0.99,"No (R, F, M only)"
+K-means,5,11.2,0.267,1.47,6 of 7,0.99,Yes

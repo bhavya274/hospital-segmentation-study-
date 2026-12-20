@@ -1,0 +1,6 @@
+segment,patients,pct_patients,pct_volume_encounters,pct_revenue,revenue_per_patient_inr,visits_per_patient,days_since_last_visit,visit_trend_growth,monsoon_share,avg_age,admissions,alos_days,pct_bed_days,occupancy_contribution_pp,readmit30_pct
+Chronic Complex Care,5307,11.79,31.7,49.23,193497.08,12.6,94.22,-0.04,0.34,56.92,11464,6.29,63.83,54.81,22.03
+Surgical & Specialty Episodes,5055,11.23,13.17,45.38,187270.09,5.5,179.9,0.14,0.36,38.39,6399,6.26,35.45,30.44,2.23
+Steady Everyday Regulars,6280,13.96,22.5,2.85,9470.86,7.56,240.03,-0.18,0.41,46.19,186,4.16,0.68,0.59,0.0
+Fast-Growing Newcomers,11836,26.3,16.25,1.25,2205.9,2.9,176.05,0.44,0.39,29.05,6,,0.02,0.01,
+Lapsed One-Timers,16522,36.72,16.38,1.29,1630.69,2.09,746.96,-0.54,0.33,34.19,9,,0.03,0.02,

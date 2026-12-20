@@ -1,0 +1,8 @@
+,effect_size,p_value,clearly_different
+Revenue per patient,0.7745054727482273,0.0,True
+Visits per patient,0.7618249592310501,0.0,True
+Days since last visit,0.8391771256977943,0.0,True
+Bed-days per patient,0.3543552976542084,0.0,True
+Visit-trend (growth),0.5679802791435449,0.0,True
+Length of stay (admissions),0.0033847199872056592,2.4222124679118805e-13,False
+30-day readmission rate,0.072716077121323,2.480720201600419e-19,False

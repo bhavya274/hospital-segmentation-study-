@@ -1,0 +1,1070 @@
+{
+ "raw_rows": {
+  "opd_visits": 194496,
+  "admissions": 18154,
+  "lab_tests": 84212,
+  "billing": 212282
+ },
+ "raw_total": 509144,
+ "dx_accuracy": 0.9798,
+ "dx_coverage": 0.9846,
+ "gst_double_rows": 13943,
+ "gst_double_pct": 6.61,
+ "gst_overstatement_inr": 12670130.403885955,
+ "revenue_before_fix": 2098737682.29,
+ "revenue_after_fix": 2086067551.8874595,
+ "clean_rows": {
+  "opd": 192952,
+  "adm": 18064,
+  "lab": 83710,
+  "bill": 211016
+ },
+ "age_missing_after_fix": 188,
+ "n_patients": 45000,
+ "skew": {
+  "skew_raw": {
+   "recency_days": 0.56,
+   "frequency": 1.41,
+   "monetary": 6.39,
+   "avg_bill": 7.4,
+   "admissions": 2.44,
+   "labs": 2.24
+  },
+  "skew_after_winsor_log": {
+   "recency_days": -0.83,
+   "frequency": 0.37,
+   "monetary": 0.84,
+   "avg_bill": 1.39,
+   "admissions": 1.75,
+   "labs": 0.95
+  }
+ },
+ "outliers_winsorised_each_tail_pct": 1,
+ "adm_total": 18064,
+ "elbow_k": 3,
+ "silhouette_best_k": 2,
+ "chosen_k": 5,
+ "ari_rfm_vs_km": 0.323,
+ "km_resample_ari": [
+  0.99364972530975,
+  0.9881130832323136
+ ],
+ "rfm_resample_ari": [
+  0.9915994270186208,
+  0.9853748631681983
+ ],
+ "network_occupancy_pct": 85.9,
+ "network_alos": 6.25,
+ "network_readmit30_pct": 14.79,
+ "total_revenue_cr": 208.61,
+ "criteria": {
+  "smallest segment >= 5% of base": [
+   11.2,
+   true
+  ],
+  ">= 3 KPIs clearly different": [
+   6,
+   true
+  ]
+ },
+ "kpi_tests_final": [
+  {
+   "kpi": "Revenue per patient",
+   "effect_size": 0.6997073110883251,
+   "p_value": 0.0,
+   "clearly_different": true
+  },
+  {
+   "kpi": "Visits per patient",
+   "effect_size": 0.6090287099341436,
+   "p_value": 0.0,
+   "clearly_different": true
+  },
+  {
+   "kpi": "Days since last visit",
+   "effect_size": 0.64082000813169,
+   "p_value": 0.0,
+   "clearly_different": true
+  },
+  {
+   "kpi": "Bed-days per patient",
+   "effect_size": 0.9620521400815861,
+   "p_value": 0.0,
+   "clearly_different": true
+  },
+  {
+   "kpi": "Visit-trend (growth)",
+   "effect_size": 0.6216102901721701,
+   "p_value": 0.0,
+   "clearly_different": true
+  },
+  {
+   "kpi": "Length of stay (admissions)",
+   "effect_size": 0.008103141160253667,
+   "p_value": 1.7259147246736474e-31,
+   "clearly_different": false
+  },
+  {
+   "kpi": "30-day readmission rate",
+   "effect_size": 0.2694377617900767,
+   "p_value": 2.0786965398560587e-276,
+   "clearly_different": true
+  }
+ ],
+ "actions_total_cost_lakh": 54.00999999999999,
+ "actions_total_benefit_lakh": 102.59000000000002,
+ "actions_total_benefit_low_lakh": 51.29,
+ "actions_total_benefit_high_lakh": 153.87999999999997,
+ "stability": [
+  {
+   "method": "K-means, re-fit per period",
+   "patients_compared": 22502,
+   "pct_changed_segment": 69.0
+  },
+  {
+   "method": "K-means, period-A model frozen",
+   "patients_compared": 22502,
+   "pct_changed_segment": 68.9
+  },
+  {
+   "method": "RFM, re-scored per period",
+   "patients_compared": 22502,
+   "pct_changed_segment": 69.4
+  },
+  {
+   "method": "Noise floor: random half-split of one period",
+   "patients_compared": 16100,
+   "pct_changed_segment": 69.8
+  }
+ ],
+ "ari_period_ab": 0.055,
+ "active_A": 37232,
+ "active_B": 30270,
+ "active_both": 22502,
+ "stability_first_run_pct_changed": 77.3,
+ "predictive_validity": [
+  {
+   "segment": "Chronic Complex Care",
+   "patients_A": 6650,
+   "revenue_per_patient_B_inr": 56579.4,
+   "pct_active_in_B": 95.1,
+   "pct_of_B_revenue": 42.9
+  },
+  {
+   "segment": "Surgical & Specialty Episodes",
+   "patients_A": 7558,
+   "revenue_per_patient_B_inr": 10063.3,
+   "pct_active_in_B": 48.3,
+   "pct_of_B_revenue": 8.7
+  },
+  {
+   "segment": "Steady Everyday Regulars",
+   "patients_A": 6499,
+   "revenue_per_patient_B_inr": 34402.8,
+   "pct_active_in_B": 80.2,
+   "pct_of_B_revenue": 25.5
+  },
+  {
+   "segment": "Fast-Growing Newcomers",
+   "patients_A": 10187,
+   "revenue_per_patient_B_inr": 13250.1,
+   "pct_active_in_B": 49.5,
+   "pct_of_B_revenue": 15.4
+  },
+  {
+   "segment": "Lapsed One-Timers",
+   "patients_A": 6338,
+   "revenue_per_patient_B_inr": 10370.6,
+   "pct_active_in_B": 35.8,
+   "pct_of_B_revenue": 7.5
+  }
+ ],
+ "pv_spearman": 0.482,
+ "stay_pct": {
+  "Chronic Complex Care": 33.5,
+  "Surgical & Specialty Episodes": 15.3,
+  "Steady Everyday Regulars": 22.0,
+  "Fast-Growing Newcomers": 12.4,
+  "Lapsed One-Timers": 14.2
+ },
+ "doctor_k": 3,
+ "unit_k": 5,
+ "doctor_seg": [
+  {
+   "segment": "Growing Family-Care Doctors",
+   "doctors": 22,
+   "encounters_per_year": 451.98,
+   "revenue_per_encounter": 7161.86,
+   "repeat_rate": 0.33,
+   "ipd_share": 0.08,
+   "alos": 3.67,
+   "readmit30_pct": 0.79,
+   "growth": 0.43,
+   "revenue_cr": 20.27,
+   "experience": 16.14,
+   "pct_doctors": 18.33,
+   "pct_revenue": 9.87
+  },
+  {
+   "segment": "Inpatient & Chronic-Care Anchors",
+   "doctors": 72,
+   "encounters_per_year": 723.69,
+   "revenue_per_encounter": 13596.71,
+   "repeat_rate": 0.31,
+   "ipd_share": 0.11,
+   "alos": 6.62,
+   "readmit30_pct": 15.88,
+   "growth": -0.16,
+   "revenue_cr": 182.87,
+   "experience": 16.1,
+   "pct_doctors": 60.0,
+   "pct_revenue": 89.04
+  },
+  {
+   "segment": "Low-Acuity OPD Doctors",
+   "doctors": 26,
+   "encounters_per_year": 266.79,
+   "revenue_per_encounter": 1084.67,
+   "repeat_rate": 0.07,
+   "ipd_share": 0.0,
+   "alos": 3.91,
+   "readmit30_pct": 5.56,
+   "growth": -0.17,
+   "revenue_cr": 2.23,
+   "experience": 18.12,
+   "pct_doctors": 21.67,
+   "pct_revenue": 1.09
+  }
+ ],
+ "unit_seg": [
+  {
+   "segment": "Growing Paediatric Units",
+   "units": 4,
+   "encounters_per_year": 1302.67,
+   "revenue_per_encounter": 1325.96,
+   "repeat_rate": 0.56,
+   "ipd_share": 0.02,
+   "alos": 3.24,
+   "readmit30_pct": 0.0,
+   "growth": 0.42,
+   "revenue_cr": 2.08,
+   "bed_days": 1212.0,
+   "pct_units": 10.0,
+   "pct_revenue": 1.01,
+   "occupancy_contribution_pp": 0.92
+  },
+  {
+   "segment": "Growing Maternity Units",
+   "units": 4,
+   "encounters_per_year": 1256.5,
+   "revenue_per_encounter": 12140.54,
+   "repeat_rate": 0.61,
+   "ipd_share": 0.12,
+   "alos": 4.04,
+   "readmit30_pct": 1.67,
+   "growth": 0.44,
+   "revenue_cr": 18.31,
+   "bed_days": 7392.0,
+   "pct_units": 10.0,
+   "pct_revenue": 8.91,
+   "occupancy_contribution_pp": 5.62
+  },
+  {
+   "segment": "Surgical & Cardiac Revenue Engines",
+   "units": 12,
+   "encounters_per_year": 1629.14,
+   "revenue_per_encounter": 22904.78,
+   "repeat_rate": 0.56,
+   "ipd_share": 0.13,
+   "alos": 7.39,
+   "readmit30_pct": 10.72,
+   "growth": -0.19,
+   "revenue_cr": 142.97,
+   "bed_days": 59773.0,
+   "pct_units": 30.0,
+   "pct_revenue": 69.62,
+   "occupancy_contribution_pp": 45.45
+  },
+  {
+   "segment": "Chronic-Care Readmission Hotspots",
+   "units": 12,
+   "encounters_per_year": 2713.0,
+   "revenue_per_encounter": 4462.4,
+   "repeat_rate": 0.67,
+   "ipd_share": 0.08,
+   "alos": 5.9,
+   "readmit30_pct": 21.06,
+   "growth": -0.12,
+   "revenue_cr": 39.9,
+   "bed_days": 44415.0,
+   "pct_units": 30.0,
+   "pct_revenue": 19.43,
+   "occupancy_contribution_pp": 33.77
+  },
+  {
+   "segment": "Low-Acuity OPD Units",
+   "units": 8,
+   "encounters_per_year": 830.46,
+   "revenue_per_encounter": 1048.01,
+   "repeat_rate": 0.2,
+   "ipd_share": 0.0,
+   "alos": 3.98,
+   "readmit30_pct": 6.36,
+   "growth": -0.22,
+   "revenue_cr": 2.11,
+   "bed_days": 159.0,
+   "pct_units": 20.0,
+   "pct_revenue": 1.03,
+   "occupancy_contribution_pp": 0.12
+  }
+ ],
+ "profile": [
+  {
+   "segment": "Chronic Complex Care",
+   "patients": 5307,
+   "pct_patients": 11.79,
+   "pct_volume_encounters": 31.7,
+   "pct_revenue": 49.23,
+   "revenue_per_patient_inr": 193497.08,
+   "visits_per_patient": 12.6,
+   "days_since_last_visit": 94.22,
+   "visit_trend_growth": -0.04,
+   "monsoon_share": 0.34,
+   "avg_age": 56.92,
+   "admissions": 11464,
+   "alos_days": 6.29,
+   "pct_bed_days": 63.83,
+   "occupancy_contribution_pp": 54.81,
+   "readmit30_pct": 22.03
+  },
+  {
+   "segment": "Surgical & Specialty Episodes",
+   "patients": 5055,
+   "pct_patients": 11.23,
+   "pct_volume_encounters": 13.17,
+   "pct_revenue": 45.38,
+   "revenue_per_patient_inr": 187270.09,
+   "visits_per_patient": 5.5,
+   "days_since_last_visit": 179.9,
+   "visit_trend_growth": 0.14,
+   "monsoon_share": 0.36,
+   "avg_age": 38.39,
+   "admissions": 6399,
+   "alos_days": 6.26,
+   "pct_bed_days": 35.45,
+   "occupancy_contribution_pp": 30.44,
+   "readmit30_pct": 2.23
+  },
+  {
+   "segment": "Steady Everyday Regulars",
+   "patients": 6280,
+   "pct_patients": 13.96,
+   "pct_volume_encounters": 22.5,
+   "pct_revenue": 2.85,
+   "revenue_per_patient_inr": 9470.86,
+   "visits_per_patient": 7.56,
+   "days_since_last_visit": 240.03,
+   "visit_trend_growth": -0.18,
+   "monsoon_share": 0.41,
+   "avg_age": 46.19,
+   "admissions": 186,
+   "alos_days": 4.16,
+   "pct_bed_days": 0.68,
+   "occupancy_contribution_pp": 0.59,
+   "readmit30_pct": 0.0
+  },
+  {
+   "segment": "Fast-Growing Newcomers",
+   "patients": 11836,
+   "pct_patients": 26.3,
+   "pct_volume_encounters": 16.25,
+   "pct_revenue": 1.25,
+   "revenue_per_patient_inr": 2205.9,
+   "visits_per_patient": 2.9,
+   "days_since_last_visit": 176.05,
+   "visit_trend_growth": 0.44,
+   "monsoon_share": 0.39,
+   "avg_age": 29.05,
+   "admissions": 6,
+   "alos_days": null,
+   "pct_bed_days": 0.02,
+   "occupancy_contribution_pp": 0.01,
+   "readmit30_pct": null
+  },
+  {
+   "segment": "Lapsed One-Timers",
+   "patients": 16522,
+   "pct_patients": 36.72,
+   "pct_volume_encounters": 16.38,
+   "pct_revenue": 1.29,
+   "revenue_per_patient_inr": 1630.69,
+   "visits_per_patient": 2.09,
+   "days_since_last_visit": 746.96,
+   "visit_trend_growth": -0.54,
+   "monsoon_share": 0.33,
+   "avg_age": 34.19,
+   "admissions": 9,
+   "alos_days": null,
+   "pct_bed_days": 0.03,
+   "occupancy_contribution_pp": 0.02,
+   "readmit30_pct": null
+  }
+ ],
+ "actions": [
+  {
+   "segment": "Chronic Complex Care",
+   "action": "Transitional-care bundle at discharge: nurse calls at 48 h and day 7, medication reconciliation, booked 14-day follow-up",
+   "target_population": "3,821 discharges / yr",
+   "contacts_or_cases_per_year": 3821,
+   "kpi": "30-day readmission rate",
+   "baseline": "22.0%",
+   "target": "15%",
+   "horizon": "12 months",
+   "cost_inr_lakh": 22.93,
+   "benefit_low_inr_lakh": 19.3,
+   "benefit_base_inr_lakh": 38.61,
+   "benefit_high_inr_lakh": 57.91,
+   "assumptions": "Rs 600/discharge; 268 readmissions avoided/yr; freed bed-days refilled 50% at Rs 13,067/bed-day, 35% margin",
+   "net_benefit_base_inr_lakh": 15.68,
+   "roi_x": 1.68,
+   "decision": "Scale with monitoring (pays back in base case)",
+   "share_of_revenue_pct": 49.23
+  },
+  {
+   "segment": "Surgical & Specialty Episodes",
+   "action": "Pre-operative clinic plus enhanced-recovery pathway (early mobilisation, discharge checklist, physio) for Cardiology, Orthopaedics and Gastro surgery",
+   "target_population": "2,133 admissions / yr",
+   "contacts_or_cases_per_year": 2133,
+   "kpi": "Average length of stay (days)",
+   "baseline": "6.3",
+   "target": "5.8",
+   "horizon": "9 months",
+   "cost_inr_lakh": 17.06,
+   "benefit_low_inr_lakh": 21.53,
+   "benefit_base_inr_lakh": 43.06,
+   "benefit_high_inr_lakh": 64.59,
+   "assumptions": "Rs 800/admission; ALOS -0.5 d = 1,066 bed-days/yr freed; 50% refilled at Rs 23,071/bed-day, 35% margin",
+   "net_benefit_base_inr_lakh": 26.0,
+   "roi_x": 2.52,
+   "decision": "Scale (pays back even in the low case)",
+   "share_of_revenue_pct": 45.38
+  },
+  {
+   "segment": "Steady Everyday Regulars",
+   "action": "Annual wellness membership (4 consults + yearly lab panel at a fixed discount) to stop the slow fade",
+   "target_population": "6,280 patients",
+   "contacts_or_cases_per_year": 6280,
+   "kpi": "Visits per patient per year (last 12 months)",
+   "baseline": "1.85",
+   "target": "2.15",
+   "horizon": "12 months",
+   "cost_inr_lakh": 8.79,
+   "benefit_low_inr_lakh": 5.58,
+   "benefit_base_inr_lakh": 11.15,
+   "benefit_high_inr_lakh": 16.73,
+   "assumptions": "20% enrol; +1.5 visits each at Rs 1,184; Rs 60 outreach + Rs 400 discount per enrolled",
+   "net_benefit_base_inr_lakh": 2.36,
+   "roi_x": 1.27,
+   "decision": "Scale with monitoring (pays back in base case)",
+   "share_of_revenue_pct": 2.85
+  },
+  {
+   "segment": "Fast-Growing Newcomers",
+   "action": "30/90-day onboarding journey: reminders for vaccines / ANC / follow-ups and a family-registration offer",
+   "target_population": "11,836 patients",
+   "contacts_or_cases_per_year": 11836,
+   "kpi": "Patients active in last 180 days",
+   "baseline": "61%",
+   "target": "71%",
+   "horizon": "6 months",
+   "cost_inr_lakh": 4.73,
+   "benefit_low_inr_lakh": 3.92,
+   "benefit_base_inr_lakh": 7.84,
+   "benefit_high_inr_lakh": 11.76,
+   "assumptions": "Rs 40/patient; +10 pp retention; annual value Rs 1,325/patient; 50% margin",
+   "net_benefit_base_inr_lakh": 3.11,
+   "roi_x": 1.66,
+   "decision": "Scale with monitoring (pays back in base case)",
+   "share_of_revenue_pct": 1.25
+  },
+  {
+   "segment": "Lapsed One-Timers",
+   "action": "Zero-touch win-back: one WhatsApp + one SMS in May (before the Jun-Sep fever peak); remove from all staff-call lists",
+   "target_population": "16,522 patients",
+   "contacts_or_cases_per_year": 16522,
+   "kpi": "Contacted patients booking within 90 days",
+   "baseline": "0% (lapsed)",
+   "target": "2%",
+   "horizon": "3 months",
+   "cost_inr_lakh": 0.5,
+   "benefit_low_inr_lakh": 0.96,
+   "benefit_base_inr_lakh": 1.93,
+   "benefit_high_inr_lakh": 2.89,
+   "assumptions": "Rs 3/contact; 2% respond; 1.5 visits at Rs 777",
+   "net_benefit_base_inr_lakh": 1.43,
+   "roi_x": 3.89,
+   "decision": "Scale (pays back even in the low case)",
+   "share_of_revenue_pct": 1.29
+  }
+ ],
+ "method_comparison": [
+  {
+   "method": "RFM scoring",
+   "segments": 6,
+   "smallest_segment_pct": 6.6,
+   "silhouette": 0.069,
+   "davies_bouldin": 2.46,
+   "kpis_clearly_different": "5 of 7",
+   "resample_stability_ARI": 0.99,
+   "uses_growth_seasonality_admissions": "No (R, F, M only)"
+  },
+  {
+   "method": "K-means",
+   "segments": 5,
+   "smallest_segment_pct": 11.2,
+   "silhouette": 0.267,
+   "davies_bouldin": 1.47,
+   "kpis_clearly_different": "6 of 7",
+   "resample_stability_ARI": 0.99,
+   "uses_growth_seasonality_admissions": "Yes"
+  }
+ ],
+ "cleaning_log": [
+  {
+   "table": "opd_visits",
+   "issue": "duplicate primary key",
+   "rows_affected": 1544,
+   "action": "dropped repeats, kept first"
+  },
+  {
+   "table": "admissions",
+   "issue": "duplicate primary key",
+   "rows_affected": 90,
+   "action": "dropped repeats, kept first"
+  },
+  {
+   "table": "lab_tests",
+   "issue": "duplicate primary key",
+   "rows_affected": 502,
+   "action": "dropped repeats, kept first"
+  },
+  {
+   "table": "billing",
+   "issue": "duplicate primary key",
+   "rows_affected": 1266,
+   "action": "dropped repeats, kept first"
+  },
+  {
+   "table": "opd_visits",
+   "issue": "visit_date in dd-mm-yyyy instead of ISO",
+   "rows_affected": 19441,
+   "action": "parsed both formats"
+  },
+  {
+   "table": "admissions",
+   "issue": "admit_date in dd-mm-yyyy instead of ISO",
+   "rows_affected": 1803,
+   "action": "parsed both formats"
+  },
+  {
+   "table": "admissions",
+   "issue": "discharge_date in dd-mm-yyyy instead of ISO",
+   "rows_affected": 1876,
+   "action": "parsed both formats"
+  },
+  {
+   "table": "lab_tests",
+   "issue": "test_date in dd-mm-yyyy instead of ISO",
+   "rows_affected": 8368,
+   "action": "parsed both formats"
+  },
+  {
+   "table": "billing",
+   "issue": "bill_date in dd-mm-yyyy instead of ISO",
+   "rows_affected": 20797,
+   "action": "parsed both formats"
+  },
+  {
+   "table": "opd_visits",
+   "issue": "hospital name spelled 4+ ways",
+   "rows_affected": 16,
+   "action": "mapped to H1-H4"
+  },
+  {
+   "table": "admissions",
+   "issue": "hospital name spelled 4+ ways",
+   "rows_affected": 16,
+   "action": "mapped to H1-H4"
+  },
+  {
+   "table": "lab_tests",
+   "issue": "hospital name spelled 4+ ways",
+   "rows_affected": 16,
+   "action": "mapped to H1-H4"
+  },
+  {
+   "table": "billing",
+   "issue": "hospital name spelled 4+ ways",
+   "rows_affected": 16,
+   "action": "mapped to H1-H4"
+  },
+  {
+   "table": "opd_visits",
+   "issue": "gender coded Male/M/male/m ...",
+   "rows_affected": 76998,
+   "action": "standardised to M/F"
+  },
+  {
+   "table": "admissions",
+   "issue": "gender coded Male/M/male/m ...",
+   "rows_affected": 7304,
+   "action": "standardised to M/F"
+  },
+  {
+   "table": "opd_visits",
+   "issue": "age typed as a date of birth",
+   "rows_affected": 34593,
+   "action": "converted: (encounter date - DOB)/365.25"
+  },
+  {
+   "table": "opd_visits",
+   "issue": "age missing/impossible after conversion",
+   "rows_affected": 162,
+   "action": "set to NaN, later filled with patient median"
+  },
+  {
+   "table": "admissions",
+   "issue": "age typed as a date of birth",
+   "rows_affected": 3295,
+   "action": "converted: (encounter date - DOB)/365.25"
+  },
+  {
+   "table": "admissions",
+   "issue": "age missing/impossible after conversion",
+   "rows_affected": 26,
+   "action": "set to NaN, later filled with patient median"
+  },
+  {
+   "table": "opd_visits",
+   "issue": "diagnosis as free text (no code)",
+   "rows_affected": 192952,
+   "action": "mapped to 12 groups: rules 178,416, fuzzy 11,557, unclassified 2,979"
+  },
+  {
+   "table": "admissions",
+   "issue": "diagnosis as free text (no code)",
+   "rows_affected": 18064,
+   "action": "mapped to 12 groups: rules 16,735, fuzzy 1,071, unclassified 258"
+  },
+  {
+   "table": "opd_visits",
+   "issue": "doctor_id missing",
+   "rows_affected": 3769,
+   "action": "kept; excluded from doctor-level analysis only"
+  },
+  {
+   "table": "admissions",
+   "issue": "doctor_id missing",
+   "rows_affected": 289,
+   "action": "kept; excluded from doctor-level analysis only"
+  },
+  {
+   "table": "billing",
+   "issue": "GST counted twice (total = net + 2xGST)",
+   "rows_affected": 13943,
+   "action": "total_clean = net + GST; Rs 12,670,130 overstatement removed"
+  },
+  {
+   "table": "billing",
+   "issue": "total does not reconcile for any other reason",
+   "rows_affected": 0,
+   "action": "none found"
+  },
+  {
+   "table": "billing",
+   "issue": "extreme bills above 99.5th pct (Rs 284,205)",
+   "rows_affected": 1056,
+   "action": "kept; winsorised when building features"
+  },
+  {
+   "table": "billing",
+   "issue": "refund / negative bills",
+   "rows_affected": 589,
+   "action": "kept (net revenue)"
+  },
+  {
+   "table": "lab_tests",
+   "issue": "test name spelled many ways",
+   "rows_affected": 46,
+   "action": "standardised to 14 tests; unmapped 0"
+  },
+  {
+   "table": "admissions",
+   "issue": "discharge before admit / zero-day stay",
+   "rows_affected": 0,
+   "action": "LOS floored at 1 day"
+  }
+ ],
+ "k_selection": [
+  {
+   "k": 2,
+   "inertia": 236213.297,
+   "silhouette": 0.423,
+   "calinski_harabasz": 32153.415,
+   "davies_bouldin": 1.049,
+   "min_segment_pct": 26.853,
+   "kpis_clearly_different": 4,
+   "readmission_effect": 0.024
+  },
+  {
+   "k": 3,
+   "inertia": 190464.796,
+   "silhouette": 0.286,
+   "calinski_harabasz": 25341.822,
+   "davies_bouldin": 1.359,
+   "min_segment_pct": 26.069,
+   "kpis_clearly_different": 5,
+   "readmission_effect": 0.034
+  },
+  {
+   "k": 4,
+   "inertia": 170612.36,
+   "silhouette": 0.272,
+   "calinski_harabasz": 20605.218,
+   "davies_bouldin": 1.406,
+   "min_segment_pct": 13.844,
+   "kpis_clearly_different": 5,
+   "readmission_effect": 0.05
+  },
+  {
+   "k": 5,
+   "inertia": 153161.152,
+   "silhouette": 0.267,
+   "calinski_harabasz": 18496.025,
+   "davies_bouldin": 1.473,
+   "min_segment_pct": 11.233,
+   "kpis_clearly_different": 6,
+   "readmission_effect": 0.269
+  },
+  {
+   "k": 6,
+   "inertia": 139551.265,
+   "silhouette": 0.251,
+   "calinski_harabasz": 17117.184,
+   "davies_bouldin": 1.43,
+   "min_segment_pct": 10.822,
+   "kpis_clearly_different": 6,
+   "readmission_effect": 0.271
+  },
+  {
+   "k": 7,
+   "inertia": 129598.144,
+   "silhouette": 0.236,
+   "calinski_harabasz": 15935.375,
+   "davies_bouldin": 1.492,
+   "min_segment_pct": 9.918,
+   "kpis_clearly_different": 6,
+   "readmission_effect": 0.271
+  },
+  {
+   "k": 8,
+   "inertia": 121996.533,
+   "silhouette": 0.238,
+   "calinski_harabasz": 14910.171,
+   "davies_bouldin": 1.433,
+   "min_segment_pct": 6.033,
+   "kpis_clearly_different": 6,
+   "readmission_effect": 0.279
+  },
+  {
+   "k": 9,
+   "inertia": 114733.067,
+   "silhouette": 0.241,
+   "calinski_harabasz": 14228.031,
+   "davies_bouldin": 1.36,
+   "min_segment_pct": 6.647,
+   "kpis_clearly_different": 6,
+   "readmission_effect": 0.301
+  },
+  {
+   "k": 10,
+   "inertia": 109042.624,
+   "silhouette": 0.239,
+   "calinski_harabasz": 13567.725,
+   "davies_bouldin": 1.427,
+   "min_segment_pct": 5.189,
+   "kpis_clearly_different": 7,
+   "readmission_effect": 0.314
+  }
+ ],
+ "rfm_profile": [
+  {
+   "segment": "Champions",
+   "patients": 12858,
+   "pct_patients": 28.57,
+   "pct_volume_encounters": 55.28,
+   "pct_revenue": 70.99,
+   "revenue_per_patient_inr": 115180.48,
+   "visits_per_patient": 9.07,
+   "days_since_last_visit": 66.97,
+   "visit_trend_growth": 0.19,
+   "monsoon_share": 0.38,
+   "avg_age": 43.23,
+   "admissions": 13894,
+   "alos_days": 6.14,
+   "pct_bed_days": 75.58,
+   "occupancy_contribution_pp": 64.91,
+   "readmit30_pct": 15.93,
+   "readmit_eligible_adm": 13496
+  },
+  {
+   "segment": "Loyal",
+   "patients": 7522,
+   "pct_patients": 16.72,
+   "pct_volume_encounters": 18.96,
+   "pct_revenue": 21.98,
+   "revenue_per_patient_inr": 60956.2,
+   "visits_per_patient": 5.32,
+   "days_since_last_visit": 221.92,
+   "visit_trend_growth": 0.04,
+   "monsoon_share": 0.36,
+   "avg_age": 39.3,
+   "admissions": 3349,
+   "alos_days": 6.68,
+   "pct_bed_days": 19.8,
+   "occupancy_contribution_pp": 17.01,
+   "readmit30_pct": 12.66,
+   "readmit_eligible_adm": 3349
+  },
+  {
+   "segment": "At Risk",
+   "patients": 5280,
+   "pct_patients": 11.73,
+   "pct_volume_encounters": 11.69,
+   "pct_revenue": 6.08,
+   "revenue_per_patient_inr": 24013.73,
+   "visits_per_patient": 4.67,
+   "days_since_last_visit": 667.51,
+   "visit_trend_growth": -0.65,
+   "monsoon_share": 0.35,
+   "avg_age": 42.05,
+   "admissions": 813,
+   "alos_days": 6.38,
+   "pct_bed_days": 4.59,
+   "occupancy_contribution_pp": 3.94,
+   "readmit30_pct": 4.67,
+   "readmit_eligible_adm": 813
+  },
+  {
+   "segment": "Promising / New",
+   "patients": 2978,
+   "pct_patients": 6.62,
+   "pct_volume_encounters": 2.56,
+   "pct_revenue": 0.16,
+   "revenue_per_patient_inr": 1111.25,
+   "visits_per_patient": 1.81,
+   "days_since_last_visit": 84.86,
+   "visit_trend_growth": 0.39,
+   "monsoon_share": 0.38,
+   "avg_age": 31.08,
+   "admissions": 6,
+   "alos_days": 4.0,
+   "pct_bed_days": 0.02,
+   "occupancy_contribution_pp": 0.02,
+   "readmit30_pct": 0.0,
+   "readmit_eligible_adm": 6
+  },
+  {
+   "segment": "Need Attention",
+   "patients": 3642,
+   "pct_patients": 8.09,
+   "pct_volume_encounters": 2.88,
+   "pct_revenue": 0.19,
+   "revenue_per_patient_inr": 1086.62,
+   "visits_per_patient": 1.67,
+   "days_since_last_visit": 293.59,
+   "visit_trend_growth": 0.33,
+   "monsoon_share": 0.32,
+   "avg_age": 31.5,
+   "admissions": 2,
+   "alos_days": 5.0,
+   "pct_bed_days": 0.01,
+   "occupancy_contribution_pp": 0.01,
+   "readmit30_pct": 0.0,
+   "readmit_eligible_adm": 2
+  },
+  {
+   "segment": "Hibernating",
+   "patients": 12720,
+   "pct_patients": 28.27,
+   "pct_volume_encounters": 8.63,
+   "pct_revenue": 0.6,
+   "revenue_per_patient_inr": 983.1,
+   "visits_per_patient": 1.43,
+   "days_since_last_visit": 783.41,
+   "visit_trend_growth": -0.46,
+   "monsoon_share": 0.35,
+   "avg_age": 32.56,
+   "admissions": 0,
+   "alos_days": null,
+   "pct_bed_days": 0.0,
+   "occupancy_contribution_pp": 0.0,
+   "readmit30_pct": null,
+   "readmit_eligible_adm": 0
+  }
+ ],
+ "migration_pct": [
+  {
+   "row_0": "Chronic Complex Care",
+   "Chronic Complex Care": 33.5,
+   "Surgical & Specialty Episodes": 10.8,
+   "Steady Everyday Regulars": 28.7,
+   "Fast-Growing Newcomers": 13.0,
+   "Lapsed One-Timers": 9.2,
+   "Inactive in period B": 4.9
+  },
+  {
+   "row_0": "Surgical & Specialty Episodes",
+   "Chronic Complex Care": 5.8,
+   "Surgical & Specialty Episodes": 15.3,
+   "Steady Everyday Regulars": 4.2,
+   "Fast-Growing Newcomers": 8.4,
+   "Lapsed One-Timers": 14.6,
+   "Inactive in period B": 51.7
+  },
+  {
+   "row_0": "Steady Everyday Regulars",
+   "Chronic Complex Care": 23.9,
+   "Surgical & Specialty Episodes": 9.5,
+   "Steady Everyday Regulars": 22.0,
+   "Fast-Growing Newcomers": 3.7,
+   "Lapsed One-Timers": 21.1,
+   "Inactive in period B": 19.8
+  },
+  {
+   "row_0": "Fast-Growing Newcomers",
+   "Chronic Complex Care": 8.0,
+   "Surgical & Specialty Episodes": 12.8,
+   "Steady Everyday Regulars": 2.8,
+   "Fast-Growing Newcomers": 12.4,
+   "Lapsed One-Timers": 13.6,
+   "Inactive in period B": 50.5
+  },
+  {
+   "row_0": "Lapsed One-Timers",
+   "Chronic Complex Care": 5.0,
+   "Surgical & Specialty Episodes": 8.4,
+   "Steady Everyday Regulars": 1.5,
+   "Fast-Growing Newcomers": 6.6,
+   "Lapsed One-Timers": 14.2,
+   "Inactive in period B": 64.2
+  }
+ ],
+ "entity_actions": [
+  {
+   "entity": "Doctors",
+   "segment": "Inpatient & Chronic-Care Anchors",
+   "size": "72 doctors (60%) \u00b7 89% of revenue",
+   "action": "Monthly peer review of each anchor doctor's readmission and ALOS against the group, with a shared discharge checklist",
+   "kpi": "Group 30-day readmission",
+   "baseline": "15.9%",
+   "target": "12%",
+   "horizon": "12 months",
+   "cost_benefit": "Doctor time ~2 h/month; delivers the patient-level readmission benefit (not additive)"
+  },
+  {
+   "entity": "Doctors",
+   "segment": "Growing Family-Care Doctors",
+   "size": "22 doctors (18%) \u00b7 10% of revenue",
+   "action": "Protect capacity: add two protected evening OPD slots per doctor per week and pre-book vaccination / ANC schedules",
+   "kpi": "Encounters per doctor per year",
+   "baseline": "452",
+   "target": "520 (+15%)",
+   "horizon": "9 months",
+   "cost_benefit": "Extra sessions funded from the same doctor hours; supports newcomer onboarding action"
+  },
+  {
+   "entity": "Doctors",
+   "segment": "Low-Acuity OPD Doctors",
+   "size": "26 doctors (22%) \u00b7 1% of revenue",
+   "action": "Move ENT / Dermatology follow-ups to teleconsult and nurse-led clinics; stop individual incentive spend on volume",
+   "kpi": "Share of follow-ups handled by teleconsult / nurse",
+   "baseline": "0%",
+   "target": "30%",
+   "horizon": "6 months",
+   "cost_benefit": "Low cost (platform already used for reminders); frees ~15% of doctor hours for higher-value clinics"
+  },
+  {
+   "entity": "Units (hospital \u00d7 dept)",
+   "segment": "Chronic-Care Readmission Hotspots",
+   "size": "12 units \u00b7 19% of revenue \u00b7 34 pp of occupancy",
+   "action": "Make General Medicine, Endocrinology and Pulmonology the first units to run the transitional-care bundle",
+   "kpi": "Unit 30-day readmission",
+   "baseline": "21.1%",
+   "target": "15%",
+   "horizon": "12 months",
+   "cost_benefit": "Same programme as Chronic Complex Care patients (not additive)"
+  },
+  {
+   "entity": "Units (hospital \u00d7 dept)",
+   "segment": "Surgical & Cardiac Revenue Engines",
+   "size": "12 units \u00b7 70% of revenue \u00b7 45 pp of occupancy",
+   "action": "Enhanced-recovery pathway and a weekly discharge-by-10am huddle in Cardiology, Orthopaedics and Gastro",
+   "kpi": "Unit ALOS (days)",
+   "baseline": "7.4",
+   "target": "6.9",
+   "horizon": "9 months",
+   "cost_benefit": "Same programme as Surgical & Specialty patients (not additive)"
+  },
+  {
+   "entity": "Units (hospital \u00d7 dept)",
+   "segment": "Growing Maternity Units",
+   "size": "4 units \u00b7 9% of revenue",
+   "action": "Reserve maternity beds and ANC slots in each hospital; package-price delivery",
+   "kpi": "Maternity bed refusals per month",
+   "baseline": "not tracked today",
+   "target": "< 2 per hospital",
+   "horizon": "6 months",
+   "cost_benefit": "Capacity re-allocation; avoids losing a fast-growing, higher-ticket group"
+  },
+  {
+   "entity": "Units (hospital \u00d7 dept)",
+   "segment": "Growing Paediatric Units",
+   "size": "4 units \u00b7 1% of revenue",
+   "action": "Vaccination-schedule recall and walk-in fever corner (Jun\u2013Sep)",
+   "kpi": "Children with a visit in last 180 days",
+   "baseline": "see newcomer KPI",
+   "target": "+10 pp",
+   "horizon": "6 months",
+   "cost_benefit": "Low cost; feeds Fast-Growing Newcomers onboarding"
+  },
+  {
+   "entity": "Units (hospital \u00d7 dept)",
+   "segment": "Low-Acuity OPD Units",
+   "size": "8 units \u00b7 1% of revenue",
+   "action": "Cap staffing at current levels; run as nurse-led / tele-follow-up units",
+   "kpi": "Cost per encounter",
+   "baseline": "current",
+   "target": "-10%",
+   "horizon": "6 months",
+   "cost_benefit": "Savings, not revenue; no new spend"
+  }
+ ],
+ "segments_ordered": [
+  "Chronic Complex Care",
+  "Surgical & Specialty Episodes",
+  "Steady Everyday Regulars",
+  "Fast-Growing Newcomers",
+  "Lapsed One-Timers"
+ ],
+ "low_value_segments_patient_pct": 77.0,
+ "low_value_segments_revenue_pct": 5.4,
+ "low_value_segments_volume_pct": 55.1,
+ "top2_patient_pct": 23.0,
+ "top2_revenue_pct": 94.6,
+ "monsoon_encounter_share_pct": 35.9,
+ "period_dates": {
+  "A": "Jan 2023 - Jun 2024",
+  "B": "Jul 2024 - Dec 2025"
+ }
+}

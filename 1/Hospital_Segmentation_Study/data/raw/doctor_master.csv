@@ -1,0 +1,121 @@
+doctor_id,doctor_name,hospital_id,department,experience_yrs
+D001,Dr. Q. Reddy,H1,General Medicine,4
+D002,Dr. T. Khan,H1,General Medicine,24
+D003,Dr. F. Siddiqui,H1,General Medicine,17
+D004,Dr. C. Siddiqui,H1,Cardiology,30
+D005,Dr. X. Rao,H1,Cardiology,16
+D006,Dr. P. Reddy,H1,Cardiology,12
+D007,Dr. A. Khan,H1,Orthopaedics,15
+D008,Dr. G. Prasad,H1,Orthopaedics,8
+D009,Dr. A. Khan,H1,Orthopaedics,6
+D010,Dr. S. Siddiqui,H1,Paediatrics,23
+D011,Dr. O. Khan,H1,Paediatrics,24
+D012,Dr. L. Naidu,H1,Paediatrics,7
+D013,Dr. V. Reddy,H1,Obstetrics & Gynaecology,28
+D014,Dr. T. Sharma,H1,Obstetrics & Gynaecology,23
+D015,Dr. S. Iyer,H1,Obstetrics & Gynaecology,25
+D016,Dr. H. Khan,H1,ENT,7
+D017,Dr. Y. Iyer,H1,ENT,29
+D018,Dr. C. Gupta,H1,ENT,14
+D019,Dr. C. Pillai,H1,Dermatology,28
+D020,Dr. I. Naidu,H1,Dermatology,10
+D021,Dr. U. Siddiqui,H1,Dermatology,25
+D022,Dr. L. Rao,H1,Pulmonology,24
+D023,Dr. Z. Gupta,H1,Pulmonology,16
+D024,Dr. C. Naidu,H1,Pulmonology,18
+D025,Dr. V. Prasad,H1,Gastroenterology,26
+D026,Dr. X. Iyer,H1,Gastroenterology,18
+D027,Dr. P. Siddiqui,H1,Gastroenterology,25
+D028,Dr. B. Verma,H1,Endocrinology,10
+D029,Dr. F. Naidu,H1,Endocrinology,30
+D030,Dr. Z. Pillai,H1,Endocrinology,26
+D031,Dr. G. Rao,H2,General Medicine,14
+D032,Dr. J. Fatima,H2,General Medicine,21
+D033,Dr. Q. Iyer,H2,General Medicine,14
+D034,Dr. E. Iyer,H2,Cardiology,25
+D035,Dr. F. Naidu,H2,Cardiology,22
+D036,Dr. S. Verma,H2,Cardiology,15
+D037,Dr. Q. Prasad,H2,Orthopaedics,16
+D038,Dr. Q. Kumar,H2,Orthopaedics,14
+D039,Dr. S. Sharma,H2,Orthopaedics,29
+D040,Dr. M. Naidu,H2,Paediatrics,4
+D041,Dr. Z. Verma,H2,Paediatrics,15
+D042,Dr. R. Khan,H2,Paediatrics,9
+D043,Dr. R. Pillai,H2,Obstetrics & Gynaecology,23
+D044,Dr. T. Reddy,H2,Obstetrics & Gynaecology,9
+D045,Dr. F. Reddy,H2,Obstetrics & Gynaecology,22
+D046,Dr. U. Gupta,H2,ENT,10
+D047,Dr. G. Khan,H2,ENT,16
+D048,Dr. X. Prasad,H2,ENT,22
+D049,Dr. W. Iyer,H2,Dermatology,20
+D050,Dr. F. Fatima,H2,Dermatology,4
+D051,Dr. K. Verma,H2,Dermatology,21
+D052,Dr. L. Naidu,H2,Pulmonology,6
+D053,Dr. D. Siddiqui,H2,Pulmonology,30
+D054,Dr. O. Naidu,H2,Pulmonology,18
+D055,Dr. T. Gupta,H2,Gastroenterology,14
+D056,Dr. X. Gupta,H2,Gastroenterology,15
+D057,Dr. J. Sharma,H2,Gastroenterology,14
+D058,Dr. N. Rao,H2,Endocrinology,29
+D059,Dr. T. Pillai,H2,Endocrinology,17
+D060,Dr. C. Verma,H2,Endocrinology,17
+D061,Dr. E. Verma,H3,General Medicine,17
+D062,Dr. K. Rao,H3,General Medicine,6
+D063,Dr. K. Prasad,H3,General Medicine,23
+D064,Dr. Z. Kumar,H3,Cardiology,23
+D065,Dr. G. Kumar,H3,Cardiology,8
+D066,Dr. W. Reddy,H3,Cardiology,3
+D067,Dr. R. Rao,H3,Orthopaedics,29
+D068,Dr. R. Kumar,H3,Orthopaedics,11
+D069,Dr. T. Joshi,H3,Orthopaedics,30
+D070,Dr. Q. Rao,H3,Paediatrics,29
+D071,Dr. H. Sharma,H3,Paediatrics,6
+D072,Dr. L. Siddiqui,H3,Paediatrics,27
+D073,Dr. W. Naidu,H3,Obstetrics & Gynaecology,15
+D074,Dr. Z. Joshi,H3,Obstetrics & Gynaecology,11
+D075,Dr. E. Rao,H3,Obstetrics & Gynaecology,23
+D076,Dr. W. Naidu,H3,ENT,23
+D077,Dr. V. Kumar,H3,ENT,3
+D078,Dr. P. Sharma,H3,ENT,26
+D079,Dr. J. Sharma,H3,Dermatology,10
+D080,Dr. O. Joshi,H3,Dermatology,10
+D081,Dr. X. Reddy,H3,Dermatology,29
+D082,Dr. P. Fatima,H3,Pulmonology,2
+D083,Dr. A. Iyer,H3,Pulmonology,10
+D084,Dr. W. Pillai,H3,Pulmonology,16
+D085,Dr. U. Khan,H3,Gastroenterology,2
+D086,Dr. B. Prasad,H3,Gastroenterology,22
+D087,Dr. Y. Rao,H3,Gastroenterology,5
+D088,Dr. T. Pillai,H3,Endocrinology,16
+D089,Dr. B. Joshi,H3,Endocrinology,16
+D090,Dr. N. Sharma,H3,Endocrinology,2
+D091,Dr. D. Fatima,H4,General Medicine,23
+D092,Dr. Y. Sharma,H4,General Medicine,14
+D093,Dr. G. Pillai,H4,General Medicine,14
+D094,Dr. P. Khan,H4,Cardiology,15
+D095,Dr. Y. Joshi,H4,Cardiology,9
+D096,Dr. S. Khan,H4,Cardiology,25
+D097,Dr. S. Gupta,H4,Orthopaedics,5
+D098,Dr. Z. Verma,H4,Orthopaedics,12
+D099,Dr. J. Kumar,H4,Orthopaedics,17
+D100,Dr. L. Khan,H4,Paediatrics,9
+D101,Dr. F. Iyer,H4,Paediatrics,27
+D102,Dr. A. Kumar,H4,Paediatrics,3
+D103,Dr. F. Khan,H4,Obstetrics & Gynaecology,28
+D104,Dr. A. Siddiqui,H4,Obstetrics & Gynaecology,6
+D105,Dr. Q. Khan,H4,Obstetrics & Gynaecology,15
+D106,Dr. B. Reddy,H4,ENT,5
+D107,Dr. W. Rao,H4,ENT,14
+D108,Dr. N. Naidu,H4,ENT,19
+D109,Dr. R. Khan,H4,Dermatology,23
+D110,Dr. O. Siddiqui,H4,Dermatology,27
+D111,Dr. Y. Prasad,H4,Dermatology,20
+D112,Dr. O. Khan,H4,Pulmonology,18
+D113,Dr. U. Joshi,H4,Pulmonology,5
+D114,Dr. K. Rao,H4,Pulmonology,3
+D115,Dr. C. Gupta,H4,Gastroenterology,8
+D116,Dr. J. Gupta,H4,Gastroenterology,30
+D117,Dr. M. Siddiqui,H4,Gastroenterology,23
+D118,Dr. B. Verma,H4,Endocrinology,5
+D119,Dr. Z. Rao,H4,Endocrinology,24
+D120,Dr. B. Siddiqui,H4,Endocrinology,13

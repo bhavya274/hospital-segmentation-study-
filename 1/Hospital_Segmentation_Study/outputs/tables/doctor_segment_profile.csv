@@ -1,0 +1,4 @@
+segment,doctors,encounters_per_year,revenue_per_encounter,repeat_rate,ipd_share,alos,readmit30_pct,growth,revenue_cr,experience,pct_doctors,pct_revenue
+Growing Family-Care Doctors,22,451.98,7161.86,0.33,0.08,3.67,0.79,0.43,20.27,16.14,18.33,9.87
+Inpatient & Chronic-Care Anchors,72,723.69,13596.71,0.31,0.11,6.62,15.88,-0.16,182.87,16.1,60.0,89.04
+Low-Acuity OPD Doctors,26,266.79,1084.67,0.07,0.0,3.91,5.56,-0.17,2.23,18.12,21.67,1.09

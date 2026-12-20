@@ -1,0 +1,6 @@
+segment,units,encounters_per_year,revenue_per_encounter,repeat_rate,ipd_share,alos,readmit30_pct,growth,revenue_cr,bed_days,pct_units,pct_revenue,occupancy_contribution_pp
+Growing Paediatric Units,4,1302.67,1325.96,0.56,0.02,3.24,0.0,0.42,2.08,1212.0,10.0,1.01,0.92
+Growing Maternity Units,4,1256.5,12140.54,0.61,0.12,4.04,1.67,0.44,18.31,7392.0,10.0,8.91,5.62
+Surgical & Cardiac Revenue Engines,12,1629.14,22904.78,0.56,0.13,7.39,10.72,-0.19,142.97,59773.0,30.0,69.62,45.45
+Chronic-Care Readmission Hotspots,12,2713.0,4462.4,0.67,0.08,5.9,21.06,-0.12,39.9,44415.0,30.0,19.43,33.77
+Low-Acuity OPD Units,8,830.46,1048.01,0.2,0.0,3.98,6.36,-0.22,2.11,159.0,20.0,1.03,0.12

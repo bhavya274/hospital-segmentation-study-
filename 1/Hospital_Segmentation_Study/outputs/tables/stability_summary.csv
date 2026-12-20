@@ -1,0 +1,5 @@
+method,patients_compared,pct_changed_segment
+"K-means, re-fit per period",22502,69.0
+"K-means, period-A model frozen",22502,68.9
+"RFM, re-scored per period",22502,69.4
+Noise floor: random half-split of one period,16100,69.8
